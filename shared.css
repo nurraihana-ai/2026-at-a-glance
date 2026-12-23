@@ -34,13 +34,14 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items
 footer img{width:220px}footer p{display:flex;flex-wrap:wrap;gap:4px 20px}footer p a{padding-block:8px;font-weight:600}
 
 /* event window */
-dialog{border:0;padding:0;width:min(860px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:#fff;color:var(--ink);box-shadow:0 0 0 7px var(--tang);overflow:auto}
+dialog{border:0;padding:0;width:min(860px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:#fff;color:var(--ink);box-shadow:0 0 0 7px #c4c3cb;overflow:auto}
 dialog::backdrop{background:#1e0d52d9}
-.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--night)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:#fff}
 .gal img{flex:0 0 100%;scroll-snap-align:center;width:100%;height:min(52vh,440px);object-fit:contain}
 .gal.w{background:#fff}.gal.w img{padding:40px}
 .dt{display:flex;gap:8px;flex-wrap:wrap;padding:10px 26px 0}
-.dt button{width:64px;height:44px;border:3px solid transparent;padding:0;background:none}.dt button img{width:100%;height:100%;object-fit:cover}.dt button[aria-current=true]{border-color:var(--tang)}
+.dt button{width:64px;height:44px;border:3px solid transparent;padding:0;background:none}.dt button img{width:100%;height:100%;object-fit:cover}.dt button[aria-current=true]{border-color:#77758a}
+dialog :focus-visible{outline-color:#77758a}
 .tx{padding:20px 26px 26px}.tx h2{font-size:clamp(23px,3vw,31px);line-height:1.15;margin:6px 0 10px}.tx .date{justify-content:flex-start;gap:14px;color:#b84a00}
 .tx p{max-width:68ch}.tx .wh{font-size:15px;font-weight:600;margin:0 0 14px;padding:0}
 .act{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
